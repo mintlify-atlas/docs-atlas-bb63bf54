@@ -1,0 +1,187 @@
+{
+  "projectType": "saas",
+  "projectName": "GenieHelper",
+  "projectDescription": "A self-hosted, subscription-based AI business manager for adult content creators that automates fan engagement, content scheduling, multi-platform management, and analytics — running on your server, not Big Tech's.",
+  "theme": "sequoia",
+  "primaryColor": "#7C3AED",
+  "lightColor": "#A78BFA",
+  "darkColor": "#4C1D95",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "tiers-and-pricing"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/fan-crm",
+              "features/ai-content-drafting",
+              "features/post-scheduling",
+              "features/media-pipeline",
+              "features/automation-triggers",
+              "features/analytics"
+            ]
+          },
+          {
+            "group": "Platform Connections",
+            "pages": [
+              "platforms/overview",
+              "platforms/onlyfans",
+              "platforms/fansly",
+              "platforms/instagram",
+              "platforms/tiktok"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Creator Guide",
+        "groups": [
+          {
+            "group": "Getting Set Up",
+            "pages": [
+              "creator-guide/onboarding",
+              "creator-guide/creator-persona",
+              "creator-guide/content-boundaries",
+              "creator-guide/monetization-profiles"
+            ]
+          },
+          {
+            "group": "Daily Workflows",
+            "pages": [
+              "creator-guide/managing-fans",
+              "creator-guide/drafting-content",
+              "creator-guide/scheduling-posts",
+              "creator-guide/custom-requests",
+              "creator-guide/messaging-campaigns"
+            ]
+          },
+          {
+            "group": "Intelligence & Privacy",
+            "pages": [
+              "creator-guide/fan-memory",
+              "creator-guide/steganographic-watermarking",
+              "creator-guide/ai-chat",
+              "creator-guide/data-sovereignty"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "System Overview",
+            "pages": [
+              "architecture/overview",
+              "architecture/tech-stack",
+              "architecture/services",
+              "architecture/auth-model"
+            ]
+          },
+          {
+            "group": "Intelligence Layer",
+            "pages": [
+              "architecture/memory-retrieval",
+              "architecture/hyde-rrf",
+              "architecture/synaptic-propagation",
+              "architecture/hebbian-consolidation",
+              "architecture/jit-skill-hydration"
+            ]
+          },
+          {
+            "group": "Stage UI",
+            "pages": [
+              "architecture/stage-architecture",
+              "architecture/agent-driven-ui",
+              "architecture/center-stage-modes",
+              "architecture/skill-registry"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Reference",
+        "groups": [
+          {
+            "group": "MCP Tools",
+            "pages": [
+              "developer/mcp-overview",
+              "developer/mcp-cms-directus",
+              "developer/mcp-ai-ollama",
+              "developer/mcp-web-stagehand",
+              "developer/mcp-media-process",
+              "developer/mcp-taxonomy-core",
+              "developer/mcp-memory-recall"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "developer/api-overview",
+              "developer/api-auth",
+              "developer/api-chat",
+              "developer/api-media",
+              "developer/api-queue"
+            ]
+          },
+          {
+            "group": "Data Model",
+            "pages": [
+              "developer/data-model-overview",
+              "developer/collections-fan-crm",
+              "developer/collections-publishing",
+              "developer/collections-media",
+              "developer/collections-automation"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "developer/contributing",
+              "developer/action-runner",
+              "developer/plugin-convention",
+              "developer/memory-pipeline"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-platform management (OnlyFans, Fansly, Instagram, TikTok) from one interface",
+    "AI content drafting with uncensored local Ollama models (no OpenAI dependency)",
+    "3,205-node proprietary adult content taxonomy for automatic classification",
+    "Per-fan CRM with 71 engagement fields, purchase history, and message sentiment",
+    "Steganographic watermarking for leak tracing per fan purchase",
+    "83-tool unified MCP server (genie-mcp-server) with 6 namespaced plugin bundles",
+    "HyDE + RRF + Synaptic LIF neuron memory retrieval pipeline",
+    "Agent-driven Stage UI with theatrical Left Wing / Center Stage / Right Wing layout",
+    "BullMQ job queue for async media processing (watermark, clip, thumbnail, publish)",
+    "Human-in-the-loop (HITL) escalation for blocked browser automation flows",
+    "Nightly Hebbian memory consolidation with FP-Growth cross-creator pattern mining",
+    "Subscription tiers (Starter/Creator/Pro/Studio) with quota enforcement"
+  ],
+  "publicApiSurface": [
+    "POST /api/genie/stream-chat — SSE agent chat stream",
+    "POST /api/captions/generate — AI caption generation",
+    "POST /api/posts/schedule — Post scheduling endpoint",
+    "GET /api/queue — BullMQ job queue status",
+    "GET /api/usage — Creator usage counts vs tier limits",
+    "cms.directus MCP plugin — 55 tools for full Directus 11 CRUD",
+    "ai.ollama MCP plugin — generate, chat, list-models",
+    "web.stagehand MCP plugin — 9 browser automation tools",
+    "media.process MCP plugin — validate, watermark, clip, thumbnail, job-status",
+    "taxonomy.core MCP plugin — search, tag-content, map-term, rebuild-graph",
+    "memory.recall MCP plugin — activate_skills, get_skill, find_skills, get_correlations",
+    "Action Runner — [ACTION:slug:{params}] deterministic execution (14 step types)"
+  ]
+}
